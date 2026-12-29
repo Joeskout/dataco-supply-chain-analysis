@@ -1,0 +1,24 @@
+market,order_region,orders_cnt,avg_scheduled_days,avg_real_days,avg_slip_days,late_pct,total_profit
+Africa,Central Africa,1677,2.92,3.56,0.64,57.96,33447.27
+Pacific Asia,South Asia,7731,2.9,3.5,0.6,56.27,165703.9
+Africa,East Africa,1852,2.94,3.51,0.57,55.94,43167.73
+Europe,Western Europe,27109,2.9,3.5,0.6,55.85,625446.08
+USCA,South of  USA,4045,2.91,3.49,0.58,55.77,88114.88
+USCA,East of USA,6915,2.92,3.5,0.58,55.66,156263.3
+Europe,Eastern Europe,3920,2.92,3.5,0.58,55.66,79717.05
+Pacific Asia,Southeast Asia,9539,2.94,3.5,0.56,55.53,211342.82
+Pacific Asia,Central Asia,553,2.77,3.42,0.65,55.33,13045.28
+Pacific Asia,West Asia,6009,2.92,3.49,0.57,55.28,118815.41
+USCA,US Center,5887,2.87,3.46,0.59,55.24,131094.23
+LATAM,Central America,28341,2.95,3.51,0.56,54.75,616341.57
+Africa,North Africa,3232,2.93,3.48,0.55,54.52,64599.86
+Europe,Southern Europe,9431,2.92,3.44,0.52,54.38,230829.23
+Pacific Asia,Eastern Asia,7280,2.96,3.53,0.57,54.33,147368.01
+LATAM,South America,14935,2.95,3.51,0.56,54.31,335154.4
+Europe,Northern Europe,9792,2.96,3.5,0.55,54.04,233450.6
+Pacific Asia,Oceania,10148,2.94,3.5,0.56,54.02,201478.02
+USCA,West of USA,7993,2.95,3.5,0.56,53.96,164940.66
+Africa,Southern Africa,1157,2.97,3.45,0.48,53.33,30826.05
+LATAM,Caribbean,8318,2.96,3.51,0.55,53.08,171825.64
+Africa,West Africa,3696,2.98,3.53,0.55,52.84,80030.27
+USCA,Canada,959,2.94,3.33,0.39,48.8,23900.71
